@@ -135,45 +135,64 @@
         </div>
       </div>
 
-      <figure class="film">
-        <video muted loop playsinline preload="none" width="1252" height="516" poster="img/mactoys-notch.webp" aria-label="Glass Notch opening from the top of the screen, with music, clipboard, Claude Code activity and screenshots">
-          <source src="img/mactoys-notch.mp4" type="video/mp4">
-        </video>
-        <figcaption>
+      <div class="tool">
+        <div class="tool-media film">
+          <video muted loop playsinline preload="none" width="990" height="796" poster="img/glass-notch.webp" aria-label="Glass Notch opening from the top of the screen: music, clipboard history, Claude Code activity, and capturing an area and text">
+            <source src="img/glass-notch.mp4" type="video/mp4">
+          </video>
+          <button class="film-toggle" type="button">Play</button>
+        </div>
+        <div class="tool-text">
           <h3><img src="img/tool-notch.webp" alt="" width="28" height="28">Glass Notch</h3>
           <p>Hover the notch and it opens with what’s playing, calls, your clipboard, Claude Code activity and screenshots.</p>
-          <button class="film-toggle" type="button">Play</button>
-        </figcaption>
-      </figure>
+          <dl class="options">
+            <div><dt>Look</dt><dd>Waterdrop, Frosted, Clear</dd></div>
+            <div><dt>Waterdrop frost</dt><dd>None, Light, Medium, Full</dd></div>
+            <div><dt>Appearance</dt><dd>Match system, Dark</dd></div>
+            <div><dt>Tint</dt><dd>Album colours, None</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="tool flip">
+        <img class="tool-media tile" src="img/mactoys-ring.webp" alt="Glass Ring open on the right edge of the screen, with apps and folders around it and quick actions inside" width="1020" height="1224" loading="lazy">
+        <div class="tool-text">
+          <h3><img src="img/tool-ring.webp" alt="" width="28" height="28">Glass Ring</h3>
+          <p>Rest the pointer on the edge of the screen for a ring of your apps, folders and quick actions.</p>
+          <dl class="options">
+            <div><dt>Look</dt><dd>Like the Dock, Waterdrop, Frosted, Clear</dd></div>
+            <div><dt>Frost</dt><dd>Light, Medium, Full</dd></div>
+            <div><dt>Appearance</dt><dd>Match system, Dark, Light</dd></div>
+            <div><dt>Outer ring</dt><dd>Shown, Hidden</dd></div>
+            <div><dt>Side</dt><dd>Right, Left</dd></div>
+            <div><dt>Edge length</dt><dd>Short, Medium, Long, Extra long</dd></div>
+            <div><dt>Closed edge</dt><dd>Hidden, Faint, Visible</dd></div>
+          </dl>
+        </div>
+      </div>
 
       <div class="tools">
         <figure>
-          <div class="tray"><img src="img/mactoys-clipboard.webp" alt="Clipboard History: a screenshot on top, then a message, a note and a link, each with the app it came from" width="768" height="1080" loading="lazy"></div>
+          <div class="tray crop"><img src="img/mactoys-clipboard.webp" alt="Clipboard History, with a screenshot just taken at the top" width="768" height="1080" loading="lazy"></div>
           <figcaption>
             <h3><img src="img/tool-clipboard.webp" alt="" width="28" height="28">Clipboard History</h3>
             <p>Everything you copy, next to your text cursor with <kbd>⌃⌥V</kbd>. Search it, pin it, or pick an emoji.</p>
           </figcaption>
         </figure>
         <figure>
-          <img class="tile" src="img/mactoys-ring.webp" alt="Glass Ring open on the right edge of the screen, with apps and folders around it and quick actions inside" width="1020" height="1224" loading="lazy">
+          <img class="tile pinned" src="img/mactoys-pin.webp" alt="A pinned window with a blue border in front of another window" width="760" height="328" loading="lazy">
           <figcaption>
-            <h3><img src="img/tool-ring.webp" alt="" width="28" height="28">Glass Ring</h3>
-            <p>Rest the pointer on the edge of the screen for a ring of your apps, folders and quick actions.</p>
+            <h3><img src="img/tool-pin.webp" alt="" width="28" height="28">Always on Top</h3>
+            <p>Press <kbd>⌃⌥T</kbd> to keep any window above the rest, with a border in the colour you choose.</p>
           </figcaption>
         </figure>
-        <div class="tools-rest">
-          <figure>
-            <img class="tile" src="img/mactoys-pin.webp" alt="A pinned window with a blue border in front of another window" width="760" height="328" loading="lazy">
-            <figcaption>
-              <h3><img src="img/tool-pin.webp" alt="" width="28" height="28">Always on Top</h3>
-              <p>Press <kbd>⌃⌥T</kbd> to keep any window above the rest, with a border in the colour you choose.</p>
-            </figcaption>
-          </figure>
-          <div class="tool-text">
+        <figure>
+          <div class="tray"><img class="glyph" src="img/tool-terminal-large.webp" alt="" width="320" height="320" loading="lazy"></div>
+          <figcaption>
             <h3><img src="img/tool-terminal.webp" alt="" width="28" height="28">Xcode Terminal</h3>
             <p>Press <kbd>⌃`</kbd> in Xcode and a real terminal slides up inside its window, already in your project’s folder.</p>
-          </div>
-        </div>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
