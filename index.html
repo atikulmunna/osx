@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mac apps by Atikul Munna</title>
+  <meta name="description" content="macToys, Mergrove, GlassLink and localTEX: four free, open source Mac apps to download.">
+  <meta name="theme-color" content="#fbfbfc">
+  <link rel="canonical" href="https://osx.aimunna.me/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mac apps nobody asked for">
+  <meta property="og:description" content="macToys, Mergrove, GlassLink and localTEX: four free, open source Mac apps to download.">
+  <meta property="og:url" content="https://osx.aimunna.me/">
+  <meta property="og:image" content="https://osx.aimunna.me/img/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mac apps nobody asked for, above the icons of macToys, Mergrove, GlassLink and localTEX">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/favicon.png">
+  <link rel="preload" href="fonts/gantari.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#apps">Skip to the apps</a>
+
+  <header class="bar">
+    <a href="https://aimunna.me">Atikul Munna</a>
+    <a href="https://github.com/atikulmunna">GitHub</a>
+  </header>
+
+  <!-- The notch. It needs app.js, so it stays hidden without it. -->
+  <nav class="notch" aria-label="Downloads" data-view="closed">
+    <button class="notch-face" type="button" aria-expanded="false" aria-controls="notch-list">
+      <span class="face-all" aria-hidden="true">
+        <img src="img/mactoys-icon.webp" alt="" width="18" height="18">
+        <img src="img/mergrove-icon.webp" alt="" width="18" height="18">
+        <img src="img/glasslink-icon.webp" alt="" width="18" height="18">
+        <img src="img/localtex-icon.webp" alt="" width="18" height="18">
+      </span>
+      <span class="face-one" aria-hidden="true">
+        <img src="img/mactoys-icon.webp" alt="" width="18" height="18">
+        <span class="face-name">macToys</span>
+        <svg viewBox="0 0 16 16" width="14" height="14"><path d="M8 2v8M4.5 7 8 10.5 11.5 7M3 13.5h10"/></svg>
+      </span>
+      <span class="sr">All downloads</span>
+    </button>
+
+    <div class="notch-panel" id="notch-list">
+      <ul>
+        <li data-app="mactoys">
+          <a class="notch-app" href="#mactoys"><img src="img/mactoys-icon.webp" alt="" width="36" height="36"><span>macToys</span></a>
+          <a class="get" data-get="mactoys" href="https://github.com/atikulmunna/things-nobody-asked-for/releases/download/mactoys-v1.0.9/macToys-1.0.9.dmg">Download<span class="sr"> macToys</span></a>
+        </li>
+        <li data-app="mergrove">
+          <a class="notch-app" href="#mergrove"><img src="img/mergrove-icon.webp" alt="" width="36" height="36"><span>Mergrove</span></a>
+          <a class="get" data-get="mergrove" href="https://github.com/atikulmunna/things-nobody-asked-for/releases/download/mergrove-v1.4.0/Mergrove-1.4.0.dmg">Download<span class="sr"> Mergrove</span></a>
+        </li>
+        <li data-app="glasslink">
+          <a class="notch-app" href="#glasslink"><img src="img/glasslink-icon.webp" alt="" width="36" height="36"><span>GlassLink</span></a>
+          <a class="get" data-get="glasslink" href="https://github.com/atikulmunna/GlassLink/releases/download/v0.2.13/GlassLink-0.2.13.dmg">Download<span class="sr"> GlassLink</span></a>
+        </li>
+        <li data-app="localtex">
+          <a class="notch-app" href="#localtex"><img src="img/localtex-icon.webp" alt="" width="36" height="36"><span>localTEX</span></a>
+          <a class="get" data-get="localtex" href="https://github.com/atikulmunna/localTEX/releases/download/v0.4.1/localTEX_0.4.1_aarch64.dmg">Download<span class="sr"> localTEX</span></a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="notch-panel notch-steps" id="notch-steps">
+      <div role="status">
+        <p class="steps-title"></p>
+        <ol>
+          <li>Open <span class="steps-file"></span> and drag <span class="steps-name"></span> into Applications.</li>
+          <li>Open it once. macOS blocks it, so click <b>Done</b>.</li>
+          <li>In System Settings › Privacy &amp; Security, click <b>Open Anyway</b>.</li>
+        </ol>
+        <p class="steps-extra"></p>
+      </div>
+      <button class="steps-close" type="button">Close</button>
+    </div>
+  </nav>
+
+  <main id="apps">
+    <section class="hero">
+      <h1>Mac apps nobody asked for</h1>
+      <p class="lead">I made them for my own Mac. They’re free, and the code is on GitHub.</p>
+
+      <ul class="shelf">
+        <li>
+          <a class="shelf-app" href="#mactoys">
+            <img src="img/mactoys-icon.webp" alt="" width="104" height="104">
+            <strong>macToys</strong>
+            <span>Five small tools in one menu bar app</span>
+          </a>
+          <a class="get" data-get="mactoys" href="https://github.com/atikulmunna/things-nobody-asked-for/releases/download/mactoys-v1.0.9/macToys-1.0.9.dmg">Download<span class="sr"> macToys</span></a>
+        </li>
+        <li>
+          <a class="shelf-app" href="#mergrove">
+            <img src="img/mergrove-icon.webp" alt="" width="104" height="104">
+            <strong>Mergrove</strong>
+            <span>GitHub as a native Mac app</span>
+          </a>
+          <a class="get" data-get="mergrove" href="https://github.com/atikulmunna/things-nobody-asked-for/releases/download/mergrove-v1.4.0/Mergrove-1.4.0.dmg">Download<span class="sr"> Mergrove</span></a>
+        </li>
+        <li>
+          <a class="shelf-app" href="#glasslink">
+            <img src="img/glasslink-icon.webp" alt="" width="104" height="104">
+            <strong>GlassLink</strong>
+            <span>Your Android phone, on your Mac</span>
+          </a>
+          <a class="get" data-get="glasslink" href="https://github.com/atikulmunna/GlassLink/releases/download/v0.2.13/GlassLink-0.2.13.dmg">Download<span class="sr"> GlassLink</span></a>
+        </li>
+        <li>
+          <a class="shelf-app" href="#localtex">
+            <img src="img/localtex-icon.webp" alt="" width="104" height="104">
+            <strong>localTEX</strong>
+            <span>LaTeX, written and compiled on your Mac</span>
+          </a>
+          <a class="get" data-get="localtex" href="https://github.com/atikulmunna/localTEX/releases/download/v0.4.1/localTEX_0.4.1_aarch64.dmg">Download<span class="sr"> localTEX</span></a>
+        </li>
+      </ul>
+      <p class="needs">All four need macOS 26 Tahoe or later.</p>
+    </section>
+
+    <section class="app" id="mactoys" data-app="mactoys" aria-labelledby="mactoys-name">
+      <div class="intro">
+        <h2 id="mactoys-name">macToys</h2>
+        <p>Small tools that make the Mac work the way I want, in one menu bar app, like PowerToys on Windows. Each one has its own switch.</p>
+        <div class="actions">
+          <a class="button" data-get="mactoys" href="https://github.com/atikulmunna/things-nobody-asked-for/releases/download/mactoys-v1.0.9/macToys-1.0.9.dmg">Download macToys</a>
+          <p class="meta"><span data-version="mactoys">Version 1.0.9, 14.4 MB</span><br><a href="https://github.com/atikulmunna/things-nobody-asked-for/tree/mactoys">Source code</a></p>
+        </div>
+      </div>
+
+      <figure class="film">
+        <video muted loop playsinline preload="none" width="1252" height="516" poster="img/mactoys-notch.webp" aria-label="Glass Notch opening from the top of the screen, with music, clipboard, Claude Code activity and screenshots">
+          <source src="img/mactoys-notch.mp4" type="video/mp4">
+        </video>
+        <figcaption>
+          <h3><img src="img/tool-notch.webp" alt="" width="28" height="28">Glass Notch</h3>
+          <p>Hover the notch and it opens with what’s playing, calls, your clipboard, Claude Code activity and screenshots.</p>
+          <button class="film-toggle" type="button">Play</button>
+        </figcaption>
+      </figure>
+
+      <div class="tools">
+        <figure>
+          <div class="tray"><img src="img/mactoys-clipboard.webp" alt="Clipboard History: a screenshot on top, then a message, a note and a link, each with the app it came from" width="768" height="1080" loading="lazy"></div>
+          <figcaption>
+            <h3><img src="img/tool-clipboard.webp" alt="" width="28" height="28">Clipboard History</h3>
+            <p>Everything you copy, next to your text cursor with <kbd>⌃⌥V</kbd>. Search it, pin it, or pick an emoji.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <img class="tile" src="img/mactoys-ring.webp" alt="Glass Ring open on the right edge of the screen, with apps and folders around it and quick actions inside" width="1020" height="1224" loading="lazy">
+          <figcaption>
+            <h3><img src="img/tool-ring.webp" alt="" width="28" height="28">Glass Ring</h3>
+            <p>Rest the pointer on the edge of the screen for a ring of your apps, folders and quick actions.</p>
+          </figcaption>
+        </figure>
+        <div class="tools-rest">
+          <figure>
+            <img class="tile" src="img/mactoys-pin.webp" alt="A pinned window with a blue border in front of another window" width="760" height="328" loading="lazy">
+            <figcaption>
+              <h3><img src="img/tool-pin.webp" alt="" width="28" height="28">Always on Top</h3>
+              <p>Press <kbd>⌃⌥T</kbd> to keep any window above the rest, with a border in the colour you choose.</p>
+            </figcaption>
+          </figure>
+          <div class="tool-text">
+            <h3><img src="img/tool-terminal.webp" alt="" width="28" height="28">Xcode Terminal</h3>
+            <p>Press <kbd>⌃`</kbd> in Xcode and a real terminal slides up inside its window, already in your project’s folder.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="app" id="mergrove" data-app="mergrove" aria-labelledby="mergrove-name">
+      <div class="intro">
+        <h2 id="mergrove-name">Mergrove</h2>
+        <p>Pin the repositories you care about and watch their workflow runs finish. Your inbox, pull requests, issues, code and logs are a click away and stay in the app.</p>
+        <div class="actions">
+          <a class="button" data-get="mergrove" href="https://github.com/atikulmunna/things-nobody-asked-for/releases/download/mergrove-v1.4.0/Mergrove-1.4.0.dmg">Download Mergrove</a>
+          <p class="meta"><span data-version="mergrove">Version 1.4.0, 9.7 MB</span><br><a href="https://github.com/atikulmunna/things-nobody-asked-for/tree/mergrove">Source code</a></p>
+        </div>
+      </div>
+
+      <div class="viewer">
+        <div class="tabs" role="tablist" aria-label="Mergrove screens">
+          <button role="tab" type="button" id="tab-home" aria-controls="view-home" aria-selected="true">Home</button>
+          <button role="tab" type="button" id="tab-inbox" aria-controls="view-inbox" aria-selected="false" tabindex="-1">Inbox</button>
+          <button role="tab" type="button" id="tab-changes" aria-controls="view-changes" aria-selected="false" tabindex="-1">Pull request</button>
+          <button role="tab" type="button" id="tab-run" aria-controls="view-run" aria-selected="false" tabindex="-1">Failed run</button>
+        </div>
+        <div class="views">
+          <div role="tabpanel" id="view-home" aria-labelledby="tab-home">
+            <img class="window" src="img/mergrove-home.webp" srcset="img/mergrove-home-1200.webp 1200w, img/mergrove-home.webp 2200w" sizes="(min-width: 1240px) 1120px, 94vw" alt="Home: eight pinned repositories with the state of their workflows, above reviews, pull requests and unread notifications" width="2200" height="1520" loading="lazy">
+          </div>
+          <div role="tabpanel" id="view-inbox" aria-labelledby="tab-inbox">
+            <img class="window" src="img/mergrove-inbox.webp" srcset="img/mergrove-inbox-1200.webp 1200w, img/mergrove-inbox.webp 2200w" sizes="(min-width: 1240px) 1120px, 94vw" alt="Inbox: unread notifications on the left, and an issue with its comments open beside them" width="2200" height="1520" loading="lazy">
+          </div>
+          <div role="tabpanel" id="view-changes" aria-labelledby="tab-changes">
+            <img class="window" src="img/mergrove-changes.webp" srcset="img/mergrove-changes-1200.webp 1200w, img/mergrove-changes.webp 2200w" sizes="(min-width: 1240px) 1120px, 94vw" alt="The changes of a pull request, with removed lines in red and added lines in green" width="2200" height="1520" loading="lazy">
+          </div>
+          <div role="tabpanel" id="view-run" aria-labelledby="tab-run">
+            <img class="window" src="img/mergrove-run.webp" srcset="img/mergrove-run-1200.webp 1200w, img/mergrove-run.webp 2200w" sizes="(min-width: 1240px) 1120px, 94vw" alt="A failed workflow run: its jobs and steps, and the log with the failed test in red" width="2200" height="1520" loading="lazy">
+          </div>
+        </div>
+        <p class="note">The people and projects in these pictures are made up.</p>
+      </div>
+    </section>
+
+    <section class="app" id="glasslink" data-app="glasslink" aria-labelledby="glasslink-name">
+      <div class="intro">
+        <h2 id="glasslink-name">GlassLink</h2>
+        <p>Use your Android phone from your Mac: mirror and control its screen, answer notifications, send texts, and share your clipboard, screenshots and files. It works over your own Wi-Fi, with no account.</p>
+        <div class="actions">
+          <a class="button" data-get="glasslink" href="https://github.com/atikulmunna/GlassLink/releases/download/v0.2.13/GlassLink-0.2.13.dmg">Download GlassLink</a>
+          <a class="button quiet" data-file="glasslink-apk" href="https://github.com/atikulmunna/GlassLink/releases/download/v0.2.13/GlassLink-0.2.13.apk">Android app</a>
+          <p class="meta"><span data-version="glasslink">Version 0.2.13, 14.9 MB</span>. You need both.<br><a href="https://github.com/atikulmunna/GlassLink">Source code</a></p>
+        </div>
+      </div>
+
+      <div class="pair">
+        <img class="window" src="img/glasslink-mac.webp" alt="GlassLink on the Mac: the phone with its battery, signal and quick actions, above its notifications and messages" width="1444" height="971" loading="lazy">
+        <img class="phone" src="img/glasslink-phone.webp" alt="GlassLink on the phone: the Mac it’s connected to, and tiles to send files, mirror and copy" width="600" height="1300" loading="lazy">
+      </div>
+    </section>
+
+    <section class="app" id="localtex" data-app="localtex" aria-labelledby="localtex-name">
+      <div class="intro">
+        <h2 id="localtex-name">localTEX</h2>
+        <p>Write on the left, see the PDF on the right. Missing packages download themselves, every project keeps its earlier versions, and your files never leave your Mac.</p>
+        <div class="actions">
+          <a class="button" data-get="localtex" href="https://github.com/atikulmunna/localTEX/releases/download/v0.4.1/localTEX_0.4.1_aarch64.dmg">Download localTEX</a>
+          <a class="button quiet" data-file="localtex-exe" href="https://github.com/atikulmunna/localTEX/releases/download/v0.4.2/localTEX_0.4.2_x64-setup.exe">Windows app</a>
+          <p class="meta"><span data-version="localtex">Version 0.4.1, 8.3 MB</span>. For Apple silicon, with <a href="https://tug.org/mactex/">MacTeX</a> or <a href="https://yihui.org/tinytex/">TinyTeX</a> installed.<br><a href="https://github.com/atikulmunna/localTEX">Source code</a></p>
+        </div>
+      </div>
+
+      <div class="stagger">
+        <img class="window" src="img/localtex-light.webp" alt="localTEX in light mode: a section of a paper beside its compiled page" width="1200" height="752" loading="lazy">
+        <img class="window" src="img/localtex-dark.webp" alt="localTEX in dark mode: the main file of a paper beside its compiled page" width="1200" height="752" loading="lazy">
+      </div>
+    </section>
+
+    <section class="first" id="first-launch" aria-labelledby="first-title">
+      <h2 id="first-title">Opening one for the first time</h2>
+      <div>
+        <p>Apple hasn’t notarized these apps, so macOS blocks each one until you allow it. You do this once per app.</p>
+        <ol>
+          <li>Open the file you downloaded and drag the app into Applications.</li>
+          <li>Open the app. When macOS blocks it, click <b>Done</b>.</li>
+          <li>Go to System Settings › Privacy &amp; Security and click <b>Open Anyway</b>.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made by <a href="https://aimunna.me">Atikul Munna</a>. Not affiliated with Apple, GitHub, Google or Microsoft.</p>
+  </footer>
+</body>
+</html>
