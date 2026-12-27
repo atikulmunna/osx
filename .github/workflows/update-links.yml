@@ -7,7 +7,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
 
 concurrency: update-links
 
@@ -23,7 +22,6 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
 
-      # A push made with this token doesn't rebuild the site, so ask for that too.
       - name: Publish the change, if there is one
         run: |
           git diff --quiet && exit 0
@@ -31,10 +29,3 @@ jobs:
           git config user.email "$(git log -1 --format=%ae)"
           git commit -am "Point the download links at the newest releases"
           git push
-          for wait in 10 30 0; do
-            gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" && exit 0
-            sleep "$wait"
-          done
-          exit 1
-        env:
-          GH_TOKEN: ${{ github.token }}
