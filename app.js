@@ -1,6 +1,6 @@
 // The page works without this file: every download is a plain link.
 // This adds the notch, the tabs of Mergrove and JunkDroid, the film's play button, and
-// swaps the download links for the newest release on GitHub.
+// swaps the download links for the newest releases on GitHub.
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -152,11 +152,26 @@ new IntersectionObserver(([e]) => {
 
 /* ---------- Newest releases ---------- */
 
+// These three have a small file that says which version is the newest. The apps read it for their
+// own updates. Unlike GitHub's list of releases, it isn't limited to 60 lookups an hour per network.
 const TOYS = 'atikulmunna/things-nobody-asked-for';
+const versions = new Intl.Collator('en', { numeric: true });
+
+for (const app of ['mactoys', 'mergrove', 'junkdroid']) {
+  fetch(`https://raw.githubusercontent.com/${TOYS}/main/updates/${app}.json`)
+    .then((res) => (res.ok ? res.json() : Promise.reject(new Error(res.status))))
+    .then(({ version, tag, dmg }) => {
+      if (tag !== `${app}-v${version}` || !/^\d[\w.-]*$/.test(version) || !/^[\w.-]+\.dmg$/.test(dmg)) return;
+      const links = $$(`[data-get="${app}"]`);
+      const saved = links[0].href.match(/-v(\d[^/]*)\/[^/]+$/)[1];
+      if (versions.compare(version, saved) <= 0) return; // The page is up to date, size included.
+      links.forEach((a) => { a.href = `https://github.com/${TOYS}/releases/download/${tag}/${dmg}`; });
+      $(`[data-version="${app}"]`).textContent = `Version ${version}`;
+    })
+    .catch(() => { /* The links in the page still work. */ });
+}
+
 const FILES = [
-  { key: 'mactoys', repo: TOYS, tag: 'mactoys-v', ext: '.dmg' },
-  { key: 'mergrove', repo: TOYS, tag: 'mergrove-v', ext: '.dmg' },
-  { key: 'junkdroid', repo: TOYS, tag: 'junkdroid-v', ext: '.dmg' },
   { key: 'glasslink', repo: 'atikulmunna/GlassLink', tag: 'v', ext: '.dmg' },
   { key: 'glasslink-apk', repo: 'atikulmunna/GlassLink', tag: 'v', ext: '.apk' },
   { key: 'localtex', repo: 'atikulmunna/localTEX', tag: 'v', ext: '.dmg' },
