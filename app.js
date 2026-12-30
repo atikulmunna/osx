@@ -1,12 +1,12 @@
 // The page works without this file: every download is a plain link.
-// This adds the notch, the Mergrove tabs, the film's play button, and
+// This adds the notch, the tabs of Mergrove and JunkDroid, the film's play button, and
 // swaps the download links for the newest release on GitHub.
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
-const NAMES = { mactoys: 'macToys', mergrove: 'Mergrove', glasslink: 'GlassLink', localtex: 'localTEX' };
+const NAMES = { mactoys: 'macToys', mergrove: 'Mergrove', junkdroid: 'JunkDroid', glasslink: 'GlassLink', localtex: 'localTEX' };
 
 /* ---------- The notch ---------- */
 
@@ -106,29 +106,33 @@ show('closed');
 addEventListener('resize', measure);
 document.fonts.ready.then(measure);
 
-/* ---------- Mergrove's screens ---------- */
+/* ---------- Mergrove's and JunkDroid's screens ---------- */
 
-const tabs = $$('[role=tab]');
-function pick(tab) {
-  for (const t of tabs) {
-    const on = t === tab;
-    t.setAttribute('aria-selected', String(on));
-    t.tabIndex = on ? 0 : -1;
-    document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+$$('[role=tablist]').forEach((list) => {
+  const tabs = $$('[role=tab]', list);
+  const keys = list.getAttribute('aria-orientation') === 'vertical'
+    ? { ArrowDown: 1, ArrowUp: -1 } : { ArrowRight: 1, ArrowLeft: -1 };
+  function pick(tab) {
+    for (const t of tabs) {
+      const on = t === tab;
+      t.setAttribute('aria-selected', String(on));
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    }
   }
-}
-tabs.forEach((tab, i) => {
-  tab.addEventListener('click', () => pick(tab));
-  tab.addEventListener('keydown', (e) => {
-    const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
-    if (!step) return;
-    e.preventDefault();
-    const next = tabs[(i + step + tabs.length) % tabs.length];
-    pick(next);
-    next.focus();
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => pick(tab));
+    tab.addEventListener('keydown', (e) => {
+      const step = keys[e.key];
+      if (!step) return;
+      e.preventDefault();
+      const next = tabs[(i + step + tabs.length) % tabs.length];
+      pick(next);
+      next.focus();
+    });
   });
+  pick(tabs[0]);
 });
-pick(tabs[0]);
 
 /* ---------- The film ---------- */
 
@@ -152,6 +156,7 @@ const TOYS = 'atikulmunna/things-nobody-asked-for';
 const FILES = [
   { key: 'mactoys', repo: TOYS, tag: 'mactoys-v', ext: '.dmg' },
   { key: 'mergrove', repo: TOYS, tag: 'mergrove-v', ext: '.dmg' },
+  { key: 'junkdroid', repo: TOYS, tag: 'junkdroid-v', ext: '.dmg' },
   { key: 'glasslink', repo: 'atikulmunna/GlassLink', tag: 'v', ext: '.dmg' },
   { key: 'glasslink-apk', repo: 'atikulmunna/GlassLink', tag: 'v', ext: '.apk' },
   { key: 'localtex', repo: 'atikulmunna/localTEX', tag: 'v', ext: '.dmg' },

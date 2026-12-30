@@ -4,24 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Mac apps by Atikul Munna</title>
-  <meta name="description" content="macToys, Mergrove, GlassLink and localTEX: four free, open source Mac apps to download.">
+  <meta name="description" content="macToys, Mergrove, JunkDroid, GlassLink and localTEX: five free, open source Mac apps to download.">
   <meta name="theme-color" content="#fbfbfc">
   <link rel="canonical" href="https://osx.aimunna.me/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Mac apps nobody asked for">
-  <meta property="og:description" content="macToys, Mergrove, GlassLink and localTEX: four free, open source Mac apps to download.">
+  <meta property="og:description" content="macToys, Mergrove, JunkDroid, GlassLink and localTEX: five free, open source Mac apps to download.">
   <meta property="og:url" content="https://osx.aimunna.me/">
   <meta property="og:image" content="https://osx.aimunna.me/img/share.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Mac apps nobody asked for, above the icons of macToys, Mergrove, GlassLink and localTEX">
+  <meta property="og:image:alt" content="Mac apps nobody asked for, above the icons of macToys, Mergrove, JunkDroid, GlassLink and localTEX">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="apple-touch-icon" href="img/favicon.png">
   <link rel="preload" href="fonts/gantari.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
   <script>document.documentElement.classList.add('js')</script>
-  <script src="app.js" defer></script>
+  <script src="app.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip" href="#apps">Skip to the apps</a>
@@ -37,6 +37,7 @@
       <span class="face-all" aria-hidden="true">
         <img src="img/mactoys-icon.webp" alt="" width="18" height="18">
         <img src="img/mergrove-icon.webp" alt="" width="18" height="18">
+        <img src="img/junkdroid-icon.webp" alt="" width="18" height="18">
         <img src="img/glasslink-icon.webp" alt="" width="18" height="18">
         <img src="img/localtex-icon.webp" alt="" width="18" height="18">
       </span>
@@ -57,6 +58,10 @@
         <li data-app="mergrove">
           <a class="notch-app" href="#mergrove"><img src="img/mergrove-icon.webp" alt="" width="36" height="36"><span>Mergrove</span></a>
           <a class="get" data-get="mergrove" href="https://github.com/atikulmunna/things-nobody-asked-for/releases/download/mergrove-v1.5.0/Mergrove-1.5.0.dmg">Download<span class="sr"> Mergrove</span></a>
+        </li>
+        <li data-app="junkdroid">
+          <a class="notch-app" href="#junkdroid"><img src="img/junkdroid-icon.webp" alt="" width="36" height="36"><span>JunkDroid</span></a>
+          <a class="get" data-get="junkdroid" href="https://github.com/atikulmunna/things-nobody-asked-for/releases/download/junkdroid-v1.0.0/JunkDroid-1.0.0.dmg">Download<span class="sr"> JunkDroid</span></a>
         </li>
         <li data-app="glasslink">
           <a class="notch-app" href="#glasslink"><img src="img/glasslink-icon.webp" alt="" width="36" height="36"><span>GlassLink</span></a>
@@ -106,6 +111,14 @@
           <a class="get" data-get="mergrove" href="https://github.com/atikulmunna/things-nobody-asked-for/releases/download/mergrove-v1.5.0/Mergrove-1.5.0.dmg">Download<span class="sr"> Mergrove</span></a>
         </li>
         <li>
+          <a class="shelf-app" href="#junkdroid">
+            <img src="img/junkdroid-icon.webp" alt="" width="104" height="104">
+            <strong>JunkDroid</strong>
+            <span>Cleans up after your developer tools</span>
+          </a>
+          <a class="get" data-get="junkdroid" href="https://github.com/atikulmunna/things-nobody-asked-for/releases/download/junkdroid-v1.0.0/JunkDroid-1.0.0.dmg">Download<span class="sr"> JunkDroid</span></a>
+        </li>
+        <li>
           <a class="shelf-app" href="#glasslink">
             <img src="img/glasslink-icon.webp" alt="" width="104" height="104">
             <strong>GlassLink</strong>
@@ -122,7 +135,7 @@
           <a class="get" data-get="localtex" href="https://github.com/atikulmunna/localTEX/releases/download/v0.4.1/localTEX_0.4.1_aarch64.dmg">Download<span class="sr"> localTEX</span></a>
         </li>
       </ul>
-      <p class="needs">All four need macOS 26 Tahoe or later.</p>
+      <p class="needs">All five need macOS 26 Tahoe or later.</p>
     </section>
 
     <section class="app" id="mactoys" data-app="mactoys" aria-labelledby="mactoys-name">
@@ -229,6 +242,66 @@
         </div>
         <p class="note">The people and projects in these pictures are made up.</p>
       </div>
+    </section>
+
+    <section class="app" id="junkdroid" data-app="junkdroid" aria-labelledby="junkdroid-name">
+      <div class="intro">
+        <h2 id="junkdroid-name">JunkDroid</h2>
+        <p>A cleaner for the Mac you code on. It finds what your package managers, Xcode, containers and deleted apps leave behind, and a trash can droid eats what you pick. New versions install with one click.</p>
+        <div class="actions">
+          <a class="button" data-get="junkdroid" href="https://github.com/atikulmunna/things-nobody-asked-for/releases/download/junkdroid-v1.0.0/JunkDroid-1.0.0.dmg">Download JunkDroid</a>
+          <p class="meta"><span data-version="junkdroid">Version 1.0.0, 1.9 MB</span><br><a href="https://github.com/atikulmunna/things-nobody-asked-for/tree/junkdroid">Source code</a></p>
+        </div>
+      </div>
+
+      <div class="rooms">
+        <div class="views">
+          <div role="tabpanel" id="view-caches" aria-labelledby="tab-caches">
+            <img class="window" src="img/junkdroid-caches.webp" alt="Caches in green: uv, Brave, Ghostty, pip and Homebrew, each with what it is and its size as a bar. Firefox is open, so it can’t be picked" width="1280" height="1200" loading="lazy">
+          </div>
+          <div role="tabpanel" id="view-leftovers" aria-labelledby="tab-leftovers">
+            <img class="window" src="img/junkdroid-leftovers.webp" alt="Leftovers in yellow: two apps that were probably left behind, and three under Check first with the reason why" width="1280" height="1200" loading="lazy">
+          </div>
+          <div role="tabpanel" id="view-containers" aria-labelledby="tab-containers">
+            <img class="window" src="img/junkdroid-containers.webp" alt="Containers in blue: 3.4 GB of unused build cache, with a note that images, containers and volumes stay" width="1280" height="1200" loading="lazy">
+          </div>
+          <div role="tabpanel" id="view-uninstall" aria-labelledby="tab-uninstall">
+            <img class="window" src="img/junkdroid-uninstall.webp" alt="Uninstall in red: Zed with its logs and preferences ticked, and its settings and data left for you to decide" width="1280" height="1200" loading="lazy">
+          </div>
+        </div>
+        <div class="room-list" role="tablist" aria-label="JunkDroid pages" aria-orientation="vertical">
+          <button role="tab" type="button" id="tab-caches" aria-controls="view-caches" aria-selected="true">
+            <img src="img/junkdroid-green.webp" alt="" width="36" height="36"><strong>Caches</strong>
+            <span>npm, pip, uv, Homebrew, Xcode builds, test browsers and your apps, sorted by what rebuilds by itself and what has to download again.</span>
+          </button>
+          <button role="tab" type="button" id="tab-leftovers" aria-controls="view-leftovers" aria-selected="false" tabindex="-1">
+            <img src="img/junkdroid-yellow.webp" alt="" width="36" height="36"><strong>Leftovers</strong>
+            <span>What deleted apps left in your Library. The ones it isn’t sure about are kept apart, with the reason why.</span>
+          </button>
+          <button role="tab" type="button" id="tab-containers" aria-controls="view-containers" aria-selected="false" tabindex="-1">
+            <img src="img/junkdroid-blue.webp" alt="" width="36" height="36"><strong>Containers</strong>
+            <span>The unused build cache of Docker, OrbStack, Rancher Desktop or Colima. Images, containers and volumes stay.</span>
+          </button>
+          <button role="tab" type="button" id="tab-uninstall" aria-controls="view-uninstall" aria-selected="false" tabindex="-1">
+            <img src="img/junkdroid-red.webp" alt="" width="36" height="36"><strong>Uninstall</strong>
+            <span>An app with its caches, logs and preferences. Its settings and data stay unless you tick them.</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="tool flip">
+        <img class="tool-media tile" src="img/junkdroid-eating.webp" alt="The droid with its lid open while a cache flies in, above a counter that says 54.5 MB, nom nom nom" width="960" height="1040" loading="lazy">
+        <div class="tool-text">
+          <h3>A careful eater</h3>
+          <p>It takes only what’s ticked, and files land in the Trash, so Undo can put them back.</p>
+          <dl class="options">
+            <div><dt>In use</dt><dd>Can’t be picked until you quit the app</dd></div>
+            <div><dt>Build cache</dt><dd>Deleted for good, so it asks first</dd></div>
+            <div><dt>Off limits</dt><dd>Password managers, wallets, notes, mail, databases, Docker images, Hugging Face models</dd></div>
+          </dl>
+        </div>
+      </div>
+      <p class="note">The files in these pictures are made up.</p>
     </section>
 
     <section class="app" id="glasslink" data-app="glasslink" aria-labelledby="glasslink-name">
